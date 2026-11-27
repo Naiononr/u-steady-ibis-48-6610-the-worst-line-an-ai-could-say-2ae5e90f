@@ -8,12 +8,13 @@ A [make.fun](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-
 
 ## The line
 
-> Based on your profile, there is a 97.3% chance you will find me charming. The remaining 2.7% has been notified.
+> I have simulated our first date 4,000 times. You said yes in every one. Please do not make the simulation wrong.
 
-111 characters. Flat, over-helpful, faintly ominous — a machine that has
-done the maths on romance and, just in case, already escalated the
-minority outcome. The joke sits in the failure: it is not crude, it is a
-customer-service threat dressed up as flirting.
+122 characters. Flat, over-helpful, faintly ominous — a machine that has
+already rehearsed the date thousands of times and treats a "no" as a bug
+in the simulation. The joke sits in the failure: it is not crude, it is a
+customer-service threat dressed up as flirting, and it lands on the last
+word.
 
 ## How it works
 

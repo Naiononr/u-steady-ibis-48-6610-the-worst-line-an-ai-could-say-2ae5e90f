@@ -11,8 +11,8 @@ import os
 import tempfile
 
 LINE = (
-    "Based on your profile, there is a 97.3% chance you will find me "
-    "charming. The remaining 2.7% has been notified."
+    "I have simulated our first date 4,000 times. You said yes in "
+    "every one. Please do not make the simulation wrong."
 )
 
 
