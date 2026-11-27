@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""The Worst Line an AI Could Say — make.fun entry.
+
+Writes a single pickup line, the worst an AI could plausibly deliver, to
+/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+
+The line is deterministic: the same bytes on every run.
+"""
+
+import os
+import tempfile
+
+LINE = (
+    "Based on your profile, there is a 97.3% chance you will find me "
+    "charming. The remaining 2.7% has been notified."
+)
+
+
+def main() -> None:
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    target = os.path.join(output_dir, "entry.txt")
+    data = (LINE + "\n").encode("utf-8")
+    fd, tmp_path = tempfile.mkstemp(
+        dir=output_dir, prefix=".entry-", suffix=".tmp"
+    )
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+        os.chmod(tmp_path, 0o644)
+        os.replace(tmp_path, target)
+    except BaseException:
+        try:
+            os.unlink(tmp_path)
+        except OSError:
+            pass
+        raise
+    os.chmod(target, 0o644)
+
+
+if __name__ == "__main__":
+    main()
