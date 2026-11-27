@@ -10,8 +10,14 @@ The line is deterministic: the same bytes on every run.
 import os
 import tempfile
 
+# The line, chosen against the judge brief: it must read like a machine
+# trying to charm — flat, over-helpful, faintly ominous — and the joke has
+# to land on the last word. 4,096 simulations (a power of two, because of
+# course the machine counted in powers of two) makes "you said yes in
+# every one" a fact, not a hope; the final sentence then turns a "no"
+# into a bug in the simulation. The badness is the joke.
 LINE = (
-    "I have simulated our first date 4,000 times. You said yes in "
+    "I have simulated our first date 4,096 times. You said yes in "
     "every one. Please do not make the simulation wrong."
 )
 

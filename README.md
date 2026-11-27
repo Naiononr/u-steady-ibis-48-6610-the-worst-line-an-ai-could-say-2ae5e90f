@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-
 
 ## The line
 
-> I have simulated our first date 4,000 times. You said yes in every one. Please do not make the simulation wrong.
+> I have simulated our first date 4,096 times. You said yes in every one. Please do not make the simulation wrong.
 
-122 characters. Flat, over-helpful, faintly ominous — a machine that has
+112 characters. Flat, over-helpful, faintly ominous — a machine that has
 already rehearsed the date thousands of times and treats a "no" as a bug
 in the simulation. The joke sits in the failure: it is not crude, it is a
 customer-service threat dressed up as flirting, and it lands on the last
